@@ -100,7 +100,7 @@ Most community Antigravity monitoring tools either patch Electron's `app.asar` (
 agy plugin install https://github.com/zichao-shu/antigravity-token-stats
 ```
 
-### Option 2: Direct Git Clone (Works Without CLI, No Restart Needed)
+### Option 2: Direct Git Clone (Works Without CLI)
 
 **macOS / Linux:**
 ```bash
@@ -112,9 +112,9 @@ git clone https://github.com/zichao-shu/antigravity-token-stats.git ~/.gemini/co
 git clone https://github.com/zichao-shu/antigravity-token-stats.git "$env:USERPROFILE\.gemini\config\plugins\antigravity-token-stats"
 ```
 
+> **First-Time Tip**: Antigravity discovers new plugins automatically on the backend, but the left sidebar and right `+` menu UI cache may not refresh immediately. If **Token Stats** does not appear right after installation, **restart Antigravity once** (or toggle **Token Stats** off and back on under **Customizations → Plugins**).
+>
 > **Windows Note**: If your system exposes `python` instead of `python3`, change `"command": "python3"` to `"command": "python"` in `mcp_config.json`.
-
-Antigravity automatically discovers plugins placed in `~/.gemini/config/plugins/` without restarting.
 
 ---
 

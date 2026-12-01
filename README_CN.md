@@ -100,7 +100,7 @@
 agy plugin install https://github.com/zichao-shu/antigravity-token-stats
 ```
 
-### 方式 2：直接 Git Clone 到全局插件目录（无需 CLI，免重启即生效）
+### 方式 2：直接 Git Clone 到全局插件目录（无需 CLI）
 
 **macOS / Linux：**
 ```bash
@@ -112,9 +112,9 @@ git clone https://github.com/zichao-shu/antigravity-token-stats.git ~/.gemini/co
 git clone https://github.com/zichao-shu/antigravity-token-stats.git "$env:USERPROFILE\.gemini\config\plugins\antigravity-token-stats"
 ```
 
+> **首次安装提示**：Antigravity 后端会自动识别新插件，但左侧边栏与右侧 `+` 菜单的前端缓存有时不会立刻刷新。如果装完没有马上看到 **Token Stats** 入口，**重启一次 Antigravity**（或在「Customizations / Plugins」里把 Token Stats 禁用再启用一次）即可显示。
+>
 > **Windows 提示**：若系统命令是 `python` 而非 `python3`，将 `mcp_config.json` 中的 `"command": "python3"` 改为 `"command": "python"` 即可。
-
-Antigravity 会自动发现 `~/.gemini/config/plugins/` 下的新插件，通常无需重启即可生效。
 
 ---
 
