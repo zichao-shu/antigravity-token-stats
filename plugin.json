@@ -1,0 +1,18 @@
+{
+  "name": "antigravity-token-stats",
+  "displayName": "Token Stats",
+  "version": "0.1.0",
+  "description": "Zero-dependency, read-only native MCP App dashboard for Google Antigravity: live context meter, annual activity heatmap, monthly bars, 24-hour drill-down, model breakdown, and local usage archive.",
+  "author": {
+    "name": "zichao-shu",
+    "url": "https://github.com/zichao-shu"
+  },
+  "homepage": "https://github.com/zichao-shu/antigravity-token-stats",
+  "repository": "https://github.com/zichao-shu/antigravity-token-stats",
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "Open Token Stats to inspect current context usage",
+    "Show my monthly and daily token activity",
+    "Check context usage across my active conversations"
+  ]
+}

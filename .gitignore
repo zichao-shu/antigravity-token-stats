@@ -1,0 +1,6 @@
+__pycache__/
+*.py[cod]
+ui-src/node_modules/
+.DS_Store
+Thumbs.db
+*.tmp
